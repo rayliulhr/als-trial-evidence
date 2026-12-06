@@ -1,0 +1,4 @@
+first_year,last_year,n,by_deadline,uncertain_timing,later,no_results,posted_snapshot,pct_by_lower,pct_by_upper,pct_snapshot,estimated_post_dates,month_only_completion,posted_before_completion
+2009,2013,55,4,0,15,36,19,7.273,7.273,34.545,10,51,0
+2014,2018,85,13,1,16,55,30,15.294,16.471,35.294,3,52,0
+2019,2023,105,28,0,11,66,39,26.667,26.667,37.143,0,6,1

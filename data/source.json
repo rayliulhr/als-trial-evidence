@@ -1,0 +1,25 @@
+{
+  "source": "ClinicalTrials.gov, U.S. National Library of Medicine",
+  "query_url": "https://clinicaltrials.gov/api/v2/studies?query.cond=Amyotrophic+Lateral+Sclerosis&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL+AND+AREA%5BOverallStatus%5DCOMPLETED&fields=NCTId%2CCondition%2COverallStatus%2CStudyType%2CCompletionDate%2CCompletionDateType%2CResultsFirstPostDate%2CResultsFirstPostDateType%2CHasResults%2CEnrollmentCount%2CEnrollmentType&countTotal=true&pageSize=500",
+  "query": {
+    "query.cond": "Amyotrophic Lateral Sclerosis",
+    "filter.advanced": "AREA[StudyType]INTERVENTIONAL AND AREA[OverallStatus]COMPLETED",
+    "fields": "NCTId,Condition,OverallStatus,StudyType,CompletionDate,CompletionDateType,ResultsFirstPostDate,ResultsFirstPostDateType,HasResults,EnrollmentCount,EnrollmentType",
+    "countTotal": "true",
+    "pageSize": "500"
+  },
+  "version_url": "https://clinicaltrials.gov/api/v2/version",
+  "registry": {
+    "apiVersion": "2.0.5",
+    "dataTimestamp": "2026-12-04T10:00:05"
+  },
+  "version_checks_http_date_utc": [
+    "2026-12-06T09:23:03+00:00",
+    "2026-12-06T09:23:04+00:00"
+  ],
+  "studies_http_date_utc": [
+    "2026-12-06T09:23:03+00:00"
+  ],
+  "search_hits": 348,
+  "snapshot_sha256": "11086b5c5458a403092b0ae3958ca4b503e20aa9498c28d29e73507aecd2d556"
+}

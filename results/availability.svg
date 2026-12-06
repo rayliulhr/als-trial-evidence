@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="650" viewBox="0 0 920 650" role="img" aria-labelledby="title desc">
+<title id="title">Availability of ALS trial results on ClinicalTrials.gov</title>
+<desc id="desc">2009 to 2013: 4 of 55 by two years, 19 at the snapshot. 2014 to 2018: 13 to 14 of 85 by two years, 30 at the snapshot. 2019 to 2023: 28 of 105 by two years, 39 at the snapshot.</desc>
+<rect width="920" height="650" fill="#fafbf9"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="42" y="45" font-size="15" fill="#00746d" font-weight="700" letter-spacing="2">ALS   /   RESEARCH TRANSPARENCY</text>
+<text x="42" y="95" font-size="39" fill="#142f44" font-weight="700" >When were trial results public?</text>
+<text x="42" y="129" font-size="19" fill="#142f44" font-weight="400" >Share of completed studies with results on ClinicalTrials.gov, grouped by completion year.</text>
+<text x="42" y="182" font-size="16" fill="#455b6d" font-weight="700" >Completed</text>
+<text x="259.0" y="182" font-size="16" fill="#455b6d" font-weight="400" text-anchor="middle">0%</text>
+<path d="M259.0 194L259.0 503" stroke="#dce5eb" stroke-width="1"/>
+<text x="347.0" y="182" font-size="16" fill="#455b6d" font-weight="400" text-anchor="middle">10%</text>
+<path d="M347.0 194L347.0 503" stroke="#dce5eb" stroke-width="1"/>
+<text x="435.0" y="182" font-size="16" fill="#455b6d" font-weight="400" text-anchor="middle">20%</text>
+<path d="M435.0 194L435.0 503" stroke="#dce5eb" stroke-width="1"/>
+<text x="523.0" y="182" font-size="16" fill="#455b6d" font-weight="400" text-anchor="middle">30%</text>
+<path d="M523.0 194L523.0 503" stroke="#dce5eb" stroke-width="1"/>
+<text x="611.0" y="182" font-size="16" fill="#455b6d" font-weight="400" text-anchor="middle">40%</text>
+<path d="M611.0 194L611.0 503" stroke="#dce5eb" stroke-width="1"/>
+<text x="699.0" y="182" font-size="16" fill="#455b6d" font-weight="400" text-anchor="middle">50%</text>
+<path d="M699.0 194L699.0 503" stroke="#dce5eb" stroke-width="1"/>
+<text x="42" y="235" font-size="20" fill="#142f44" font-weight="700" >2009 to 2013</text>
+<text x="42" y="261" font-size="17" fill="#455b6d" font-weight="400" >55 studies</text>
+<path d="M259 228L323.0 228" stroke="#00746d" stroke-width="13"/>
+<text x="335.0" y="234" font-size="18" fill="#00746d" font-weight="700" >7%   (4/55)</text>
+<path d="M259 261L563.0 261" stroke="#142f44" stroke-width="13"/>
+<text x="575.0" y="267" font-size="18" fill="#142f44" font-weight="700" >35%   (19/55)</text>
+<text x="244" y="233" font-size="14" fill="#00746d" font-weight="700" text-anchor="end">By 2 years</text>
+<text x="244" y="266" font-size="14" fill="#142f44" font-weight="700" text-anchor="end">Snapshot</text>
+<text x="42" y="342" font-size="20" fill="#142f44" font-weight="700" >2014 to 2018</text>
+<text x="42" y="368" font-size="17" fill="#455b6d" font-weight="400" >85 studies</text>
+<path d="M259 335L393.5882352941177 335" stroke="#00746d" stroke-width="13"/>
+<path d="M393.5882352941177 335L403.94117647058823 335" stroke="#73bcb2" stroke-width="13"/>
+<text x="415.94117647058823" y="341" font-size="18" fill="#00746d" font-weight="700" >15 to 16%   (13 to 14/85)</text>
+<path d="M259 368L569.5882352941177 368" stroke="#142f44" stroke-width="13"/>
+<text x="581.5882352941177" y="374" font-size="18" fill="#142f44" font-weight="700" >35%   (30/85)</text>
+<text x="244" y="340" font-size="14" fill="#00746d" font-weight="700" text-anchor="end">By 2 years</text>
+<text x="244" y="373" font-size="14" fill="#142f44" font-weight="700" text-anchor="end">Snapshot</text>
+<text x="42" y="449" font-size="20" fill="#142f44" font-weight="700" >2019 to 2023</text>
+<text x="42" y="475" font-size="17" fill="#455b6d" font-weight="400" >105 studies</text>
+<path d="M259 442L493.6666666666667 442" stroke="#00746d" stroke-width="13"/>
+<text x="505.6666666666667" y="448" font-size="18" fill="#00746d" font-weight="700" >27%   (28/105)</text>
+<path d="M259 475L585.8571428571429 475" stroke="#142f44" stroke-width="13"/>
+<text x="597.8571428571429" y="481" font-size="18" fill="#142f44" font-weight="700" >37%   (39/105)</text>
+<text x="244" y="447" font-size="14" fill="#00746d" font-weight="700" text-anchor="end">By 2 years</text>
+<text x="244" y="480" font-size="14" fill="#142f44" font-weight="700" text-anchor="end">Snapshot</text>
+<path d="M42 522L878 522" stroke="#dce5eb" stroke-width="1"/>
+<text x="42" y="550" font-size="16" fill="#455b6d" font-weight="400" >The two-year measure includes results posted by the second anniversary of study completion.</text>
+<text x="42" y="573" font-size="16" fill="#455b6d" font-weight="400" >Older studies had longer to post by the snapshot. Ranges reflect uncertainty in the dates.</text>
+<text x="42" y="596" font-size="16" fill="#455b6d" font-weight="400" >Registry estimates supply 13 posting dates. Results published only in journals are outside this count.</text>
+<text x="42" y="628" font-size="15" fill="#142f44" font-weight="700" >Source   ClinicalTrials.gov   /   Processed 2026-12-04   /   Independent analysis</text>
+</g>
+</svg>

@@ -1,0 +1,349 @@
+nct_id,conditions_json,completion,completion_type,has_results,first_post,first_post_type,enrollment,enrollment_type
+NCT00004771,"[""Spinal Muscular Atrophy"", ""Amyotrophic Lateral Sclerosis"", ""Spinobulbar Muscular Atrophy""]",,,0,,,40,
+NCT00005674,"[""Amyotrophic Lateral Sclerosis""]",,,0,,,,
+NCT00005766,"[""Amyotrophic Lateral Sclerosis""]",,,0,,,,
+NCT00021697,"[""Amyotrophic Lateral Sclerosis""]",2002-04,ACTUAL,0,,,100,
+NCT00035815,"[""Amyotrophic Lateral Sclerosis""]",2007-12,ACTUAL,1,2013-02-15,ESTIMATED,330,ACTUAL
+NCT00036413,"[""Amyotrophic Lateral Sclerosis""]",2002-10,ACTUAL,0,,,44,ACTUAL
+NCT00047723,"[""Amyotrophic Lateral Sclerosis""]",2007-01,ACTUAL,0,,,400,
+NCT00070993,"[""Amyotrophic Lateral Sclerosis""]",2006-05,,0,,,110,
+NCT00072709,"[""Amyotrophic Lateral Sclerosis""]",2004-12,ACTUAL,0,,,551,ACTUAL
+NCT00107770,"[""Amyotrophic Lateral Sclerosis""]",2007-09,ACTUAL,0,,,40,ACTUAL
+NCT00116558,"[""Amyotrophic Lateral Sclerosis""]",2012-01,ACTUAL,1,2019-07-31,ACTUAL,153,ACTUAL
+NCT00125203,"[""Amyotrophic Lateral Sclerosis"", ""Sialorrhea""]",2007-08,ACTUAL,0,,,20,
+NCT00136110,"[""Amyotrophic Lateral Sclerosis""]",2007-02,ACTUAL,0,,,165,ACTUAL
+NCT00140218,"[""Amyotrophic Lateral Sclerosis""]",2006-12,ACTUAL,0,,,30,ACTUAL
+NCT00140452,"[""Amyotrophic Lateral Sclerosis"", ""ALS""]",2007-11,ACTUAL,0,,,24,ESTIMATED
+NCT00204464,"[""Amyotrophic Lateral Sclerosis""]",2004-12,,0,,,40,
+NCT00214110,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2005-01,ACTUAL,0,,,100,
+NCT00230074,"[""Amyotrophic Lateral Sclerosis""]",2005-02,ACTUAL,0,,,350,ACTUAL
+NCT00243932,"[""Amyotrophic Lateral Sclerosis"", ""Lou Gehrig's Disease""]",2008-03,ACTUAL,1,2011-03-17,ESTIMATED,185,ACTUAL
+NCT00244244,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2007-01,ACTUAL,0,,,80,
+NCT00298597,"[""Chronic Stroke"", ""Amyotrophic Lateral Sclerosis""]",2009-03,ACTUAL,0,,,180,ESTIMATED
+NCT00324454,"[""Motor Neuron Disease"", ""Amyotrophic Lateral Sclerosis"", ""Primary Lateral Sclerosis"", ""Progressive Muscular Atrophy""]",2008-06,ACTUAL,0,,,20,ACTUAL
+NCT00326625,"[""Amyotrophic Lateral Sclerosis""]",2008-06-17,ACTUAL,1,2021-10-20,ACTUAL,366,ACTUAL
+NCT00330681,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2008-09-30,ACTUAL,1,2017-05-17,ACTUAL,206,ACTUAL
+NCT00349622,"[""Amyotrophic Lateral Sclerosis"", ""ALS""]",2012-11,ACTUAL,1,2014-04-01,ESTIMATED,513,ACTUAL
+NCT00353665,"[""Amyotrophic Lateral Sclerosis""]",2009-01,ACTUAL,0,,,63,ACTUAL
+NCT00355576,"[""Amyotrophic Lateral Sclerosis""]",2007-05,ACTUAL,0,,,86,ACTUAL
+NCT00372879,"[""Amyotrophic Lateral Sclerosis""]",2010-08,ACTUAL,0,,,32,ACTUAL
+NCT00386464,"[""Amyotrophic Lateral Sclerosis""]",2007-09,ACTUAL,0,,,60,ESTIMATED
+NCT00397423,"[""Amyotrophic Lateral Sclerosis""]",2007-08,ACTUAL,0,,,40,ACTUAL
+NCT00403104,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2008-12,ACTUAL,0,,,420,ACTUAL
+NCT00409721,"[""Amyotrophic Lateral Sclerosis""]",2010-12,ACTUAL,0,,,42,ESTIMATED
+NCT00415519,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2008-07-31,ACTUAL,1,2017-12-20,ACTUAL,25,ACTUAL
+NCT00424463,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2009-05-31,ACTUAL,1,2018-06-04,ACTUAL,181,ACTUAL
+NCT00444613,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2014-07,ACTUAL,0,,,373,ACTUAL
+NCT00445172,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2017-03-31,ACTUAL,0,,,135,ACTUAL
+NCT00542412,"[""Amyotrophic Lateral Sclerosis""]",2004-12,ACTUAL,0,,,414,ACTUAL
+NCT00573443,"[""Pseudobulbar Affect (PBA)""]",2009-09,ACTUAL,1,2013-07-10,ESTIMATED,326,ACTUAL
+NCT00580593,"[""Amyotrophic Lateral Sclerosis""]",2012-03,ACTUAL,0,,,60,ACTUAL
+NCT00600873,"[""Amyotrophic Lateral Sclerosis""]",2009-01,ACTUAL,0,,,10,ACTUAL
+NCT00613899,"[""Amyotrophic Lateral Sclerosis""]",2008-10,ACTUAL,0,,,40,ACTUAL
+NCT00635960,"[""Amyotrophic Lateral Sclerosis""]",2010-05,ACTUAL,0,,,40,ESTIMATED
+NCT00647296,"[""Amyotrophic Lateral Sclerosis""]",2009-09-04,ACTUAL,1,2021-07-08,ACTUAL,194,ACTUAL
+NCT00694941,"[""Amyotrophic Lateral Sclerosis (ALS)""]",,,0,,,15,ACTUAL
+NCT00696332,"[""ALS""]",2010-05,ACTUAL,0,,,559,ACTUAL
+NCT00706147,"[""Amyotrophic Lateral Sclerosis""]",2016-11,ACTUAL,0,,,38,ACTUAL
+NCT00748501,"[""Amyotrophic Lateral Sclerosis""]",2010-06,ACTUAL,0,,,45,ACTUAL
+NCT00790582,"[""Amyotrophic Lateral Sclerosis""]",2010-03,ACTUAL,1,2020-10-30,ACTUAL,109,ACTUAL
+NCT00800501,"[""Amyotrophic Lateral Sclerosis""]",2011-06,ACTUAL,0,,,18,ACTUAL
+NCT00812851,"[""Cramps"", ""Amyotrophic Lateral Sclerosis""]",2008-04,ACTUAL,0,,,24,ACTUAL
+NCT00833820,"[""Amyotrophic Lateral Sclerosis""]",2008-12,ACTUAL,0,,,20,ACTUAL
+NCT00847847,"[""Amyotrophic Lateral Sclerosis""]",2012-04,ACTUAL,0,,,14,ACTUAL
+NCT00855400,"[""Amyotrophic Lateral Sclerosis""]",2010-02,ACTUAL,0,,,11,ACTUAL
+NCT00860951,"[""Healthy"", ""Amyotrophic Lateral Sclerosis"", ""Neuromuscular Disease"", ""Spinal Cord Injury"", ""Cerebral Palsy""]",2012-05,ACTUAL,1,2015-06-11,ESTIMATED,29,ACTUAL
+NCT00868166,"[""Amyotrophic Lateral Sclerosis""]",2011-09-30,ACTUAL,1,2019-02-15,ACTUAL,512,ACTUAL
+NCT00875446,"[""Amyotrophic Lateral Sclerosis""]",2011-09-09,ACTUAL,0,,,76,ACTUAL
+NCT00876772,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2012-07,ACTUAL,0,,,40,ACTUAL
+NCT00877604,"[""Amyotrophic Lateral Sclerosis""]",2012-04,ACTUAL,1,2014-11-26,ESTIMATED,34,ACTUAL
+NCT00879593,"[""Amyotrophic Lateral Sclerosis""]",2017-01,ACTUAL,0,,,66,ACTUAL
+NCT00919555,"[""Amyotrophic Lateral Sclerosis""]",2012-03,ACTUAL,0,,,28,ACTUAL
+NCT00925847,"[""Amyotrophic Lateral Sclerosis""]",2011-04,ACTUAL,0,,,23,ACTUAL
+NCT00931944,"[""Amyotrophic Lateral Sclerosis""]",2013-07,ACTUAL,1,2021-08-16,ACTUAL,74,ACTUAL
+NCT00956488,"[""Amyotrophic Lateral Sclerosis"", ""Motor Neuron Disease"", ""Lou Gehrig's Disease""]",2010-09,ACTUAL,0,,,9,ACTUAL
+NCT00958048,"[""Amyotrophic Lateral Sclerosis""]",2013-04,ACTUAL,0,,,70,ACTUAL
+NCT00965497,"[""Major Depression"", ""Multiple Sclerosis"", ""Amyotrophic Lateral Sclerosis""]",2010-03,ACTUAL,1,2011-09-07,ESTIMATED,13,ACTUAL
+NCT00983983,"[""Amyotrophic Lateral Sclerosis""]",2013-05,ACTUAL,1,2015-02-27,ESTIMATED,28,ACTUAL
+NCT01020331,"[""Amyotrophic Lateral Sclerosis""]",2009-10,ACTUAL,0,,,20,ACTUAL
+NCT01041222,"[""Familial Amyotrophic Lateral Sclerosis""]",2012-01,ACTUAL,0,,,33,ACTUAL
+NCT01051882,"[""Amyotrophic Lateral Sclerosis""]",2013-03,ACTUAL,0,,,12,ACTUAL
+NCT01083667,"[""Familial Amyotrophic Lateral Sclerosis""]",2016-05,ACTUAL,1,2017-06-19,ACTUAL,32,ACTUAL
+NCT01089010,"[""Amyotrophic Lateral Sclerosis""]",2010-11,ACTUAL,0,,,67,ACTUAL
+NCT01091142,"[""Amyotrophic Lateral Sclerosis""]",,,0,,,56,ESTIMATED
+NCT01119001,"[""Amyotrophic Lateral Sclerosis""]",2010-08,ACTUAL,1,2015-06-12,ESTIMATED,13,ACTUAL
+NCT01123148,"[""Healthy"", ""Amyotrophic Lateral Sclerosis""]",2010-08,ACTUAL,1,2016-08-01,ESTIMATED,16,ACTUAL
+NCT01123200,"[""Amyotrophic Lateral Sclerosis""]",2011-05,ACTUAL,1,2017-03-15,ACTUAL,1,ACTUAL
+NCT01142856,"[""Amyotrophic Lateral Sclerosis""]",2011-04,ACTUAL,0,,,1,ACTUAL
+NCT01154283,"[""Amyotrophic Lateral Sclerosis""]",2011-10,ACTUAL,1,2017-01-02,ESTIMATED,28,ACTUAL
+NCT01160263,"[""Amyotrophic Lateral Sclerosis""]",2014-10,ACTUAL,0,,,16,ACTUAL
+NCT01160367,"[""Amyotrophic Lateral Sclerosis"", ""GI Cancer"", ""Pancreatic Cancer""]",2014-03-26,ACTUAL,0,,,431,ACTUAL
+NCT01232738,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2013-05,ACTUAL,1,2018-05-18,ACTUAL,36,ACTUAL
+NCT01254539,"[""Amyotrophic Lateral Sclerosis""]",2015-11-20,ACTUAL,0,,,63,ACTUAL
+NCT01257581,"[""Amyotrophic Lateral Sclerosis""]",2013-02,ACTUAL,1,2014-12-04,ESTIMATED,60,ACTUAL
+NCT01259050,"[""Amyotrophic Lateral Sclerosis""]",2012-03,ACTUAL,0,,,10,ESTIMATED
+NCT01277315,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2012-06,ACTUAL,0,,,20,ACTUAL
+NCT01281189,"[""Amyotrophic Lateral Sclerosis""]",2012-11,ACTUAL,1,2021-06-07,ACTUAL,942,ACTUAL
+NCT01281631,"[""Amyotrophic Lateral Sclerosis""]",2012-09,ACTUAL,0,,,136,ACTUAL
+NCT01285583,"[""Amyotrophic Lateral Sclerosis""]",2012-03,ACTUAL,0,,,271,ACTUAL
+NCT01363401,"[""Amyotrophic Lateral Sclerosis"", ""ALS""]",2013-08,ACTUAL,1,2016-07-20,ESTIMATED,72,ACTUAL
+NCT01378676,"[""Amyotrophic Lateral Sclerosis""]",2012-03,ACTUAL,0,,,49,ACTUAL
+NCT01424163,"[""Amyotrophic Lateral Sclerosis""]",2012-02,ACTUAL,0,,,57,ACTUAL
+NCT01424176,"[""Amyotrophic Lateral Sclerosis"", ""Renal Insufficiency""]",2012-01,ACTUAL,0,,,36,ACTUAL
+NCT01449578,"[""Amyotrophic Lateral Sclerosis""]",2012-01,ACTUAL,0,,,63,ACTUAL
+NCT01486849,"[""Amyotrophic Lateral Sclerosis""]",2012-03,ACTUAL,0,,,27,ACTUAL
+NCT01492686,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2014-10-31,ACTUAL,1,2018-12-31,ACTUAL,137,ACTUAL
+NCT01504009,"[""Amyotrophic Lateral Sclerosis""]",2016-06,ACTUAL,0,,,6,ACTUAL
+NCT01511029,"[""Amyotrophic Lateral Sclerosis""]",2012-05,ACTUAL,0,,,68,ACTUAL
+NCT01521728,"[""Amyotrophic Lateral Sclerosis""]",2016-02,ACTUAL,0,,,60,ACTUAL
+NCT01536249,"[""Amyotrophic Lateral Sclerosis""]",2012-04,ACTUAL,0,,,14,ACTUAL
+NCT01551940,"[""Sialorrhea"", ""Amyotrophic Lateral Sclerosis""]",2014-03,ACTUAL,0,,,18,ACTUAL
+NCT01605006,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2017-02,ACTUAL,0,,,97,ACTUAL
+NCT01609283,"[""Amyotrophic Lateral Sclerosis""]",2019-01-31,ACTUAL,0,,,27,ACTUAL
+NCT01639391,"[""Amyotrophic Lateral Sclerosis""]",2015-03-17,ACTUAL,0,,,19,ACTUAL
+NCT01640067,"[""Amyotrophic Lateral Sclerosis""]",2015-12,ACTUAL,0,,,18,ACTUAL
+NCT01641965,"[""Amyotrophic Lateral Sclerosis""]",2015-12,ACTUAL,0,,,42,ACTUAL
+NCT01709149,"[""Amyotrophic Lateral Sclerosis""]",2014-03,ACTUAL,1,2020-03-31,ACTUAL,711,ACTUAL
+NCT01746381,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2019-12,ACTUAL,0,,,30,ACTUAL
+NCT01753076,"[""Amyotrophic Lateral Sclerosis""]",2015-01-22,ACTUAL,1,2017-04-19,ACTUAL,304,ACTUAL
+NCT01758510,"[""Amyotrophic Lateral Sclerosis"", ""Motor Neuron Disease"", ""Neuromuscular Disease"", ""Neurodegenerative Disease"", ""Central Nervous System Disease""]",2017-04-10,ACTUAL,0,,,6,ACTUAL
+NCT01759797,"[""Amyotrophic Lateral Sclerosis""]",2014-03,ACTUAL,0,,,6,ACTUAL
+NCT01771640,"[""Amyotrophic Lateral Sclerosis""]",2014-12,ACTUAL,0,,,8,ACTUAL
+NCT01776970,"[""Motor Neuron Disease"", ""Amyotrophic Lateral Sclerosis (ALS)""]",2015-12,ACTUAL,0,,,60,ACTUAL
+NCT01777646,"[""Amyotrophic Lateral Sclerosis""]",2015-09,ACTUAL,0,,,14,ACTUAL
+NCT01786174,"[""Amyotrophic Lateral Sclerosis""]",2015-05,ACTUAL,1,2015-12-31,ESTIMATED,30,ACTUAL
+NCT01786603,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2016-07-27,ACTUAL,1,2020-01-27,ACTUAL,80,ACTUAL
+NCT01806857,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2015-03,ACTUAL,1,2017-03-24,ACTUAL,90,ACTUAL
+NCT01811355,"[""Muscle Cramps in Amyotrophic Lateral Sclerosis""]",2016-05,ACTUAL,1,2017-06-27,ACTUAL,23,ACTUAL
+NCT01823380,"[""Amyotrophic Lateral Sclerosis""]",2015-09,ACTUAL,0,,,127,ACTUAL
+NCT01825551,"[""Amyotrophic Lateral Sclerosis""]",2013-11,ACTUAL,0,,,40,ACTUAL
+NCT01849770,"[""Sporadic Amyotrophic Lateral Sclerosis""]",2014-08,ACTUAL,1,2015-10-12,ESTIMATED,75,ACTUAL
+NCT01854294,"[""Amyotrophic Lateral Sclerosis""]",2014-07,ACTUAL,0,,,12,ACTUAL
+NCT01879241,"[""Amyotrophic Lateral Sclerosis""]",2016-08,ACTUAL,0,,,252,ACTUAL
+NCT01884571,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2016-01,ACTUAL,1,2017-07-31,ACTUAL,31,ACTUAL
+NCT01906658,"[""Amyotrophic Lateral Sclerosis""]",2014-12,ACTUAL,1,2017-01-06,ESTIMATED,43,ACTUAL
+NCT01933321,"[""Amyotrophic Lateral Sclerosis""]",2014-06,ACTUAL,0,,,14,ACTUAL
+NCT01938495,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2017-04,ACTUAL,0,,,52,ACTUAL
+NCT01994109,"[""Sialorrhea""]",2017-01,ACTUAL,1,2019-08-15,ACTUAL,187,ACTUAL
+NCT01995903,"[""Amyotrophic Lateral Sclerosis""]",2015-10,ACTUAL,0,,,50,ACTUAL
+NCT02017912,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2016-07,ACTUAL,1,2024-06-06,ACTUAL,48,ACTUAL
+NCT02039401,"[""Amyotrophic Lateral Sclerosis""]",2024-03-06,ACTUAL,1,2023-09-21,ACTUAL,18,ACTUAL
+NCT02059759,"[""Amyotrophic Lateral Sclerosis""]",2016-05-25,ACTUAL,0,,,36,ACTUAL
+NCT02118727,"[""Amyotrophic Lateral Sclerosis"", ""Frontal Temporal Dementia""]",2021-07-22,ACTUAL,1,2022-11-29,ACTUAL,89,ACTUAL
+NCT02152449,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2021-06,ACTUAL,0,,,229,ACTUAL
+NCT02164253,"[""ALS (Amyotrophic Lateral Sclerosis)"", ""Iron Overload""]",2016-12,ACTUAL,0,,,23,ACTUAL
+NCT02166944,"[""Amyotrophic Lateral Sclerosis"", ""ALS Functional Ration Scale"", ""TAR-DNA-binding Protein-43"", ""Tamoxifen"", ""mTOR""]",2019-09-18,ACTUAL,0,,,20,ACTUAL
+NCT02236065,"[""Brain Injury"", ""Cerebral Palsy"", ""Amyotrophic Lateral Sclerosis"", ""Parkinson's Disease""]",2016-07,ACTUAL,0,,,10,ACTUAL
+NCT02236897,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2017-03,ACTUAL,0,,,36,ACTUAL
+NCT02238626,"[""Amyotrophic Lateral Sclerosis""]",2017-12,ACTUAL,1,2021-11-05,ACTUAL,70,ACTUAL
+NCT02288091,"[""Amyotrophic Lateral Sclerosis""]",2016-03,ACTUAL,1,2017-10-02,ACTUAL,32,ACTUAL
+NCT02290886,"[""Amyotrophic Lateral Sclerosis""]",2022-03-02,ACTUAL,0,,,52,ACTUAL
+NCT02306109,"[""Amyotrophic Lateral Sclerosis""]",2018-04,ACTUAL,0,,,65,ACTUAL
+NCT02306590,"[""Amyotrophic Lateral Sclerosis""]",2018-09,ACTUAL,0,,,207,ACTUAL
+NCT02313402,"[""Amyotrophic Lateral Sclerosis""]",2015-04,ACTUAL,0,,,12,ACTUAL
+NCT02383654,"[""Amyotrophic Lateral Sclerosis""]",2016-01,ACTUAL,0,,,1,ACTUAL
+NCT02418546,"[""Neurodegenerative Disease"", ""Weight Loss"", ""Amyotrophic Lateral Sclerosis"", ""Parkinson's Disease"", ""Huntington's Disease"", ""Cachexia""]",2018-03,ACTUAL,1,2020-04-20,ACTUAL,78,ACTUAL
+NCT02437110,"[""Amyotrophic Lateral Sclerosis""]",2023-05-09,ACTUAL,1,2024-01-09,ACTUAL,122,ACTUAL
+NCT02447952,"[""Amyotrophic Lateral Sclerosis""]",2017-06-01,ACTUAL,1,2018-12-26,ACTUAL,25,ACTUAL
+NCT02450552,"[""Amyotrophic Lateral Sclerosis""]",2018-02,ACTUAL,1,2019-08-28,ACTUAL,65,ACTUAL
+NCT02460679,"[""Amyotrophic Lateral Sclerosis""]",2018-02-23,ACTUAL,1,2020-09-23,ACTUAL,19,ACTUAL
+NCT02464748,"[""Motor Neuron Disease""]",2016-04,ACTUAL,0,,,77,ACTUAL
+NCT02464852,"[""Motor Neurone Disease""]",2015-12,ACTUAL,0,,,15,ACTUAL
+NCT02469675,"[""Spinal Cord Injury (SCI)"", ""Amyotrophic Lateral Sclerosis (ALS)""]",2018-07-31,ACTUAL,0,,,39,ACTUAL
+NCT02469896,"[""ALS"", ""Amyotrophic Lateral Sclerosis"", ""Lou Gehrig's Disease"", ""Motor Neuron Disease""]",2018-07-11,ACTUAL,1,2019-12-18,ACTUAL,22,ACTUAL
+NCT02479802,"[""Amyotrophic Lateral Sclerosis""]",2016-06,ACTUAL,1,2020-06-16,ACTUAL,13,ACTUAL
+NCT02487407,"[""Amyotrophic Lateral Sclerosis""]",2017-06,ACTUAL,0,,,66,ACTUAL
+NCT02492516,"[""Amyotrophic Lateral Sclerosis""]",2017-04,ACTUAL,0,,,19,ACTUAL
+NCT02496767,"[""Amyotrophic Lateral Sclerosis""]",2017-09-27,ACTUAL,1,2020-06-19,ACTUAL,744,ACTUAL
+NCT02525471,"[""ALS""]",2017-10-18,ACTUAL,1,2021-03-03,ACTUAL,24,ACTUAL
+NCT02537132,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2018-01,,0,,,48,ACTUAL
+NCT02548663,"[""Amyotrophic Lateral Sclerosis""]",2015-05,ACTUAL,0,,,30,ACTUAL
+NCT02588677,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2018-03,ACTUAL,0,,,394,ACTUAL
+NCT02590276,"[""Frontotemporal Lobar Degeneration"", ""Amyotrophic Lateral Sclerosis""]",2020-10-27,ACTUAL,0,,,100,ESTIMATED
+NCT02623699,"[""Amyotrophic Lateral Sclerosis""]",2021-07-16,ACTUAL,1,2023-07-28,ACTUAL,176,ACTUAL
+NCT02645461,"[""Amyotrophic Lateral Sclerosis""]",2015-12,ACTUAL,0,,,50,ACTUAL
+NCT02655614,"[""Amyotrophic Lateral Sclerosis""]",2020-03-16,ACTUAL,0,,,54,ACTUAL
+NCT02670226,"[""Amyotrophic Lateral Sclerosis""]",2019-12-09,ACTUAL,0,,,37,ACTUAL
+NCT02682030,"[""Amyotrophic Lateral Sclerosis""]",2018-12,ACTUAL,1,2020-08-25,ACTUAL,5,ACTUAL
+NCT02709330,"[""ALS (Amyotrophic Lateral Sclerosis)""]",2017-09-13,ACTUAL,1,2018-12-13,ACTUAL,60,ACTUAL
+NCT02710110,"[""Amyotrophic Lateral Sclerosis""]",2019-02-07,ACTUAL,0,,,50,ACTUAL
+NCT02710162,"[""Amyotrophic Lateral Sclerosis""]",2017-12-19,ACTUAL,0,,,21,ACTUAL
+NCT02714036,"[""Amyotrophic Lateral Sclerosis""]",2020-06-30,ACTUAL,1,2024-09-24,ACTUAL,35,ACTUAL
+NCT02750982,"[""Alzheimer's Disease"", ""Amyotrophic Lateral Sclerosis"", ""Brain Injury"", ""Huntington's Disease"", ""Multiple Sclerosis"", ""Parkinson's Disease"", ""Stroke"", ""Spinal Cord Injury""]",2018-08,ACTUAL,0,,,24,ACTUAL
+NCT02759003,"[""Amyotrophic Lateral Sclerosis""]",2014-03,ACTUAL,0,,,50,ACTUAL
+NCT02781454,"[""Sporadic Amyotrophic Lateral Sclerosis""]",2018-09-30,ACTUAL,1,2019-12-05,ACTUAL,20,ACTUAL
+NCT02789059,"[""Neuromuscular Diseases""]",2017-12,ACTUAL,0,,,17,ACTUAL
+NCT02794857,"[""Amyotrophic Lateral Sclerosis""]",2017-12-12,ACTUAL,0,,,138,ACTUAL
+NCT02851914,"[""Depression"", ""Amyotrophic Lateral Sclerosis""]",2019-05-30,ACTUAL,0,,,2,ACTUAL
+NCT02868580,"[""Amyotrophic Lateral Sclerosis""]",2018-12,ACTUAL,0,,,43,ACTUAL
+NCT02870634,"[""Amyotrophic Lateral Sclerosis"", ""Motor Neuron Disease""]",2020-01-30,ACTUAL,0,,,50,ESTIMATED
+NCT02872142,"[""Amyotrophic Lateral Sclerosis""]",2019-08-15,ACTUAL,1,2021-05-05,ACTUAL,12,ACTUAL
+NCT02880033,"[""Parkinson's Disease"", ""Amyotrophic Lateral Sclerosis"", ""Oxidative Stress"", ""Iron Overload""]",2020-03,ACTUAL,0,,,90,ACTUAL
+NCT02891629,"[""ALS (Amyotrophic Lateral Sclerosis)""]",2017-02-28,ACTUAL,1,2019-08-28,ACTUAL,15,ACTUAL
+NCT02936635,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2018-10-26,ACTUAL,1,2021-05-12,ACTUAL,280,ACTUAL
+NCT02943850,"[""Amyotrophic Lateral Sclerosis""]",2019-10-18,ACTUAL,0,,,18,ACTUAL
+NCT02987413,"[""Motor Neuron Disease""]",2017-04-05,ACTUAL,0,,,3,ACTUAL
+NCT03019419,"[""ALS""]",2020-12-23,ACTUAL,0,,,66,ACTUAL
+NCT03039673,"[""Amyotrophic Lateral Sclerosis""]",2021-07-22,ACTUAL,0,,,304,ACTUAL
+NCT03070119,"[""ALS Caused by Superoxide Dismutase 1 (SOD1) Mutation""]",2024-08-12,ACTUAL,1,2025-08-29,ACTUAL,139,ACTUAL
+NCT03085706,"[""Amyotrophic Lateral Sclerosis""]",2013-06,ACTUAL,0,,,14,ACTUAL
+NCT03095989,"[""Amyotrophic Lateral Sclerosis""]",2019-02,ACTUAL,0,,,100,ACTUAL
+NCT03113630,"[""Amyotrophic Lateral Sclerosis""]",2016-10-04,ACTUAL,0,,,60,ACTUAL
+NCT03114215,"[""ALS"", ""Amyotrophic Lateral Sclerosis"", ""Motor Neuron Disease""]",2017-12,ACTUAL,0,,,30,ACTUAL
+NCT03127514,"[""Amyotrophic Lateral Sclerosis"", ""Motor Neuron Disease"", ""Neuromuscular Diseases"", ""Neurodegenerative Diseases"", ""Spinal Cord Diseases"", ""TDP-43 Proteinopathies"", ""Nervous System Diseases"", ""Central Nervous System Diseases""]",2019-11-24,ACTUAL,1,2021-08-11,ACTUAL,137,ACTUAL
+NCT03150290,"[""Amyotrophic Lateral Sclerosis""]",2019-04-01,ACTUAL,0,,,10,ACTUAL
+NCT03154450,"[""Motor Neuron Disease""]",2017-04-01,ACTUAL,0,,,19,ACTUAL
+NCT03160898,"[""Amyotrophic Lateral Sclerosis""]",2019-03-07,ACTUAL,1,2020-09-11,ACTUAL,458,ACTUAL
+NCT03168711,"[""Amyotrophic Lateral Sclerosis""]",2020-01-07,ACTUAL,1,2021-02-18,ACTUAL,48,ACTUAL
+NCT03186040,"[""Amyotrophic Lateral Sclerosis""]",2020-05-31,ACTUAL,0,,,7,ACTUAL
+NCT03201991,"[""Amyotrophic Lateral Sclerosis""]",2018-04-18,ACTUAL,0,,,9,ACTUAL
+NCT03202017,"[""Amyotrophic Lateral Sclerosis""]",2022-12-30,ACTUAL,0,,,23,ACTUAL
+NCT03204500,"[""Amyotrophic Lateral Sclerosis"", ""Amyotrophic Lateral Sclerosis, Sporadic""]",2019-08,ACTUAL,0,,,43,ACTUAL
+NCT03214224,"[""ALS""]",2019-09-30,ACTUAL,1,2019-04-09,ACTUAL,49,ACTUAL
+NCT03237741,"[""Amyotrophic Lateral Sclerosis""]",2017-12-14,ACTUAL,0,,,18,ACTUAL
+NCT03241784,"[""ALS (Amyotrophic Lateral Sclerosis)""]",2018-04-10,ACTUAL,1,2026-06-17,ACTUAL,3,ACTUAL
+NCT03280056,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2020-09-29,ACTUAL,1,2024-02-29,ACTUAL,196,ACTUAL
+NCT03293069,"[""Amyotrophic Lateral Sclerosis""]",2024-05-06,ACTUAL,0,,,372,ACTUAL
+NCT03293394,"[""Amyotrophic Lateral Sclerosis""]",2018-07-01,ACTUAL,1,2019-11-22,ACTUAL,30,ACTUAL
+NCT03321487,"[""Amyotrophic Lateral Sclerosis""]",2023-09-11,ACTUAL,0,,,4,ACTUAL
+NCT03324399,"[""Amyotrophic Lateral Sclerosis"", ""ALS""]",2019-06-26,ACTUAL,0,,,5,ACTUAL
+NCT03326622,"[""Amyotrophic Lateral Sclerosis""]",2015-06-30,ACTUAL,0,,,48,ACTUAL
+NCT03359538,"[""Amyotrophic Lateral Sclerosis""]",2022-02-15,ACTUAL,0,,,63,ACTUAL
+NCT03411863,"[""Amyotrophic Lateral Sclerosis""]",2021-06-01,ACTUAL,1,2022-10-25,ACTUAL,19,ACTUAL
+NCT03427086,"[""Amyotrophic Lateral Sclerosis""]",2021-05-10,ACTUAL,0,,,12,ACTUAL
+NCT03455309,"[""Staphylococcus Aureus""]",2019-10-15,ACTUAL,0,,,382,ACTUAL
+NCT03456882,"[""Amyotrophic Lateral Sclerosis""]",2021-05-30,ACTUAL,1,2023-04-21,ACTUAL,147,ACTUAL
+NCT03472950,"[""ALS""]",2022-12-09,ACTUAL,1,2024-12-09,ACTUAL,14,ACTUAL
+NCT03481348,"[""Amyotrophic Lateral Sclerosis""]",2020-07-21,ACTUAL,0,,,20,ACTUAL
+NCT03482050,"[""ALS (Amyotrophic Lateral Sclerosis)""]",2020-06-22,ACTUAL,0,,,16,ACTUAL
+NCT03487263,"[""Motor Neuron Disease"", ""Amyotrophic Lateral Sclerosis""]",2018-12-30,ACTUAL,0,,,10,ACTUAL
+NCT03488524,"[""Amyotrophic Lateral Sclerosis"", ""ALS""]",2021-03-01,ACTUAL,1,2025-08-13,ACTUAL,90,ACTUAL
+NCT03489200,"[""Amyotrophic Lateral Sclerosis""]",2017-06,ACTUAL,0,,,32,ACTUAL
+NCT03491462,"[""Amyotrophic Lateral Sclerosis""]",2020-12-18,ACTUAL,1,2023-08-24,ACTUAL,245,ACTUAL
+NCT03505021,"[""Amyotrophic Lateral Sclerosis""]",2020-07-23,ACTUAL,1,2021-08-31,ACTUAL,496,ACTUAL
+NCT03506425,"[""ALS""]",2019-03-28,ACTUAL,1,2019-12-24,ACTUAL,15,ACTUAL
+NCT03516994,"[""Metastatic Cancer"", ""Congestive Heart Failure"", ""Chronic Obstructive Pulmonary Disease"", ""Parkinson Disease"", ""Interstitial Lung Disease"", ""Amyotrophic Lateral Sclerosis"", ""End Stage Liver Disease"", ""End Stage Renal Disease"", ""Diabetes Complications""]",2024-04-15,ACTUAL,0,,,790,ACTUAL
+NCT03520517,"[""Amyotrophic Lateral Sclerosis"", ""ALS"", ""Lou Gehrig Disease"", ""Lou Gehrig's Disease"", ""Lou-Gehrigs Disease"", ""Motor Neuron Disease, Amyotrophic Lateral Sclerosis""]",2018-10-08,ACTUAL,0,,,22,ACTUAL
+NCT03548311,"[""Amyotrophic Lateral Sclerosis""]",2025-02-18,ACTUAL,0,,,130,ACTUAL
+NCT03613038,"[""Amyotrophic Lateral Sclerosis"", ""Parkinson Disease""]",2022-02-28,ACTUAL,0,,,100,ACTUAL
+NCT03618966,"[""Amyotrophic Lateral Sclerosis""]",2017-11-01,ACTUAL,0,,,22,ACTUAL
+NCT03626012,"[""Amyotrophic Lateral Sclerosis""]",2021-11-17,ACTUAL,0,,,106,ACTUAL
+NCT03645031,"[""Amyotrophic Lateral Sclerosis (ALS)"", ""Neuromuscular Diseases""]",2023-06-02,ACTUAL,1,2025-05-15,ACTUAL,29,ACTUAL
+NCT03693781,"[""Amyotrophic Lateral Sclerosis""]",2023-01-03,ACTUAL,0,,,54,ACTUAL
+NCT03694132,"[""Amyotrophic Lateral Sclerosis""]",2021-03-31,ACTUAL,0,,,52,ACTUAL
+NCT03707795,"[""Familial Amyotrophic Lateral Sclerosis""]",2019-01-10,ACTUAL,0,,,6,ACTUAL
+NCT03766321,"[""Amyotrophic Lateral Sclerosis""]",2025-06-01,ACTUAL,0,,,42,ACTUAL
+NCT03792490,"[""Amyotrophic Lateral Sclerosis""]",2023-11-01,ACTUAL,0,,,120,ACTUAL
+NCT03793868,"[""Amyotrophic Lateral Sclerosis""]",2020-09-01,ACTUAL,0,,,22,ACTUAL
+NCT03809845,"[""Motor Neuron Disease"", ""Benign Fasciculation-Cramp Syndrome""]",2019-03-01,ACTUAL,0,,,25,ACTUAL
+NCT03828123,"[""Motor Neuron Disease, Amyotrophic Lateral Sclerosis""]",2017-08-18,ACTUAL,0,,,26,ACTUAL
+NCT03851302,"[""Spinal Cord Injuries"", ""Amyotrophic Lateral Sclerosis""]",2022-10-31,ACTUAL,1,2025-11-10,ACTUAL,21,ACTUAL
+NCT03876002,"[""Healthy Volunteers"", ""Amyotrophic Lateral Sclerosis""]",2018-02-07,ACTUAL,0,,,23,ACTUAL
+NCT03883581,"[""Amyotrophic Lateral Sclerosis""]",2021-11-22,ACTUAL,1,2023-03-08,ACTUAL,28,ACTUAL
+NCT03929068,"[""Amyotrophic Lateral Sclerosis"", ""Motor Neuron Disease""]",2022-07-08,ACTUAL,0,,,15,ACTUAL
+NCT03945279,"[""Amyotrophic Lateral Sclerosis""]",2021-06-21,ACTUAL,0,,,49,ACTUAL
+NCT03954600,"[""Healthy Volunteers""]",2019-10-09,ACTUAL,0,,,49,ACTUAL
+NCT03975608,"[""Amyotrophic Lateral Sclerosis"", ""Psychological Stress""]",2020-11-15,ACTUAL,0,,,5,ACTUAL
+NCT03984708,"[""Amyotrophic Lateral Sclerosis""]",2024-03-05,ACTUAL,0,,,9,ACTUAL
+NCT03986671,"[""Obstructive Sleep Apnea"", ""Amyotrophic Lateral Sclerosis"", ""Muscular Dystrophies"", ""Healthy""]",2021-03-26,ACTUAL,1,2022-06-21,ACTUAL,50,ACTUAL
+NCT04055623,"[""ALS (Amyotrophic Lateral Sclerosis)""]",2021-09-15,ACTUAL,1,2026-10-28,ACTUAL,11,ACTUAL
+NCT04090684,"[""ALS (Amyotrophic Lateral Sclerosis)""]",2022-01-20,ACTUAL,0,,,10,ACTUAL
+NCT04098406,"[""Amyotrophic Lateral Sclerosis""]",2021-07-13,ACTUAL,1,2024-07-03,ACTUAL,45,ACTUAL
+NCT04165850,"[""Amyotrophic Lateral Sclerosis"", ""ALS""]",2021-01-19,ACTUAL,0,,,16,ACTUAL
+NCT04172792,"[""Amyotrophic Lateral Sclerosis""]",2021-04-05,ACTUAL,0,,,64,ACTUAL
+NCT04176224,"[""Japanese Patients With ALS""]",2019-09-04,ACTUAL,1,2024-01-24,ACTUAL,9,ACTUAL
+NCT04204889,"[""ALS""]",2023-08-02,ACTUAL,0,,,18,ACTUAL
+NCT04245709,"[""Amyotrophic Lateral Sclerosis""]",2021-03-10,ACTUAL,1,2022-09-06,ACTUAL,25,ACTUAL
+NCT04254913,"[""Japanese Patients With ALS""]",2020-04-22,ACTUAL,1,2024-01-24,ACTUAL,6,ACTUAL
+NCT04257760,"[""Amyotrophic Lateral Sclerosis""]",2022-10-30,ACTUAL,0,,,66,ACTUAL
+NCT04293484,"[""Motor Neuron Disease, Familial"", ""Amyotrophic Lateral Sclerosis With Dementia""]",2022-07-31,ACTUAL,0,,,31,ACTUAL
+NCT04313166,"[""Amyotrophic Lateral Sclerosis""]",2022-02-15,ACTUAL,0,,,55,ACTUAL
+NCT04322149,"[""Amyotrophic Lateral Sclerosis""]",2022-03-24,ACTUAL,1,2023-06-28,ACTUAL,54,ACTUAL
+NCT04406675,"[""Social Cognition""]",2026-05-29,ACTUAL,0,,,58,ACTUAL
+NCT04414345,"[""Amyotrophic Lateral Sclerosis""]",2023-03-07,ACTUAL,1,2023-07-25,ACTUAL,161,ACTUAL
+NCT04436497,"[""Amyotrophic Lateral Sclerosis""]",2022-05-04,ACTUAL,1,2023-07-25,ACTUAL,162,ACTUAL
+NCT04436510,"[""Amyotrophic Lateral Sclerosis""]",2022-12-06,ACTUAL,1,2023-06-12,ACTUAL,167,ACTUAL
+NCT04454840,"[""Amyotrophic Lateral Sclerosis""]",2019-05-01,ACTUAL,0,,,20,ACTUAL
+NCT04468919,"[""Amyotrophic Lateral Sclerosis"", ""Brainstem Stroke"", ""Muscular Dystrophies"", ""Parkinson's Disease and Parkinsonism"", ""Multiple System Atrophy"", ""Brain Tumor Adult"", ""Spinal Cord Injuries"", ""Locked-in Syndrome""]",2025-05-05,ACTUAL,0,,,55,ACTUAL
+NCT04490148,"[""ALS""]",2024-06-30,ACTUAL,1,2024-06-18,ACTUAL,34,ACTUAL
+NCT04499963,"[""Amyotrophic Lateral Sclerosis""]",2022-08-30,ACTUAL,1,2023-09-28,ACTUAL,100,ACTUAL
+NCT04516096,"[""Amyotrophic Lateral Sclerosis""]",2023-01-31,ACTUAL,0,,,28,ACTUAL
+NCT04557410,"[""Amyotrophic Lateral Sclerosis""]",2021-05-25,ACTUAL,0,,,12,ACTUAL
+NCT04569435,"[""Amyotrophic Lateral Sclerosis""]",2024-04-23,ACTUAL,0,,,17,ACTUAL
+NCT04575727,"[""Neurodegenerative Diseases"", ""Alzheimer Disease"", ""Amyotrophic Lateral Sclerosis""]",2024-06-21,ACTUAL,0,,,17,ACTUAL
+NCT04577404,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2023-08-09,ACTUAL,1,2024-08-28,ACTUAL,124,ACTUAL
+NCT04615923,"[""Amyotrophic Lateral Sclerosis""]",2022-07-14,ACTUAL,1,2023-08-23,ACTUAL,163,ACTUAL
+NCT04632225,"[""Amyotrophic Lateral Sclerosis""]",2024-07-15,ACTUAL,1,2025-05-06,ACTUAL,18,ACTUAL
+NCT04654689,"[""Amyotrophic Lateral Sclerosis""]",2023-02-04,ACTUAL,0,,,90,ACTUAL
+NCT04691011,"[""Amyotrophic Lateral Sclerosis""]",2025-06-04,ACTUAL,0,,,22,ACTUAL
+NCT04695210,"[""Motor Neuron Disease"", ""Amyotrophic Lateral Sclerosis""]",2026-03-31,ACTUAL,0,,,149,ACTUAL
+NCT04719403,"[""Amyotrophic Lateral Sclerosis""]",2022-06-09,ACTUAL,0,,,79,ACTUAL
+NCT04744532,"[""Amyotrophic Lateral Sclerosis""]",2024-07-31,ACTUAL,0,,,46,ACTUAL
+NCT04745299,"[""Amyotrophic Lateral Sclerosis""]",2024-11-13,ACTUAL,0,,,123,ACTUAL
+NCT04762589,"[""Amyotrophic Lateral Sclerosis""]",2022-06-28,ACTUAL,0,,,43,ACTUAL
+NCT04788745,"[""Amyotrophic Lateral Sclerosis"", ""Motor Neuron Disease""]",2023-05-24,ACTUAL,0,,,21,ACTUAL
+NCT04797845,"[""Amyotrophic Lateral Sclerosis"", ""Noninvasive Ventilation""]",2023-09-18,ACTUAL,0,,,33,ACTUAL
+NCT04800926,"[""Amyotrophic Lateral Sclerosis""]",2019-10-30,ACTUAL,0,,,4,ACTUAL
+NCT04820478,"[""Amyotrophic Lateral Sclerosis""]",2025-02-12,ACTUAL,0,,,81,ACTUAL
+NCT04821479,"[""Amyotrophic Lateral Sclerosis""]",2020-12-31,ACTUAL,0,,,20,ACTUAL
+NCT04840823,"[""Amyotrophic Lateral Sclerosis""]",2023-11-15,ACTUAL,0,,,8,ACTUAL
+NCT04866771,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2025-01-01,ACTUAL,1,2025-08-07,ACTUAL,14,ACTUAL
+NCT04875949,"[""Pure Autonomic Failure"", ""Amyotrophic Lateral Sclerosis"", ""Postural Orthostatic Tachycardia Syndrome"", ""Anti-Cholinergic Receptors Antibodies""]",2019-04,ACTUAL,0,,,75,ACTUAL
+NCT04889248,"[""Amyotrophic Lateral Sclerosis""]",2021-11-12,ACTUAL,0,,,20,ACTUAL
+NCT04894240,"[""Motor Neuron Disease""]",2023-11-29,ACTUAL,0,,,12,ACTUAL
+NCT04947436,"[""Amyotrophic Lateral Sclerosis"", ""Respiratory Muscle Weakness""]",2017-09-17,ACTUAL,1,2021-11-04,ACTUAL,28,ACTUAL
+NCT04953286,"[""Amyotrophic Lateral Sclerosis""]",2023-09-30,ACTUAL,0,,,55,ACTUAL
+NCT04993755,"[""Amyotrophic Lateral Sclerosis"", ""Frontotemporal Dementia""]",2023-09-01,ACTUAL,0,,,42,ACTUAL
+NCT04998305,"[""Amyotrophic Lateral Sclerosis"", ""Muscle Cramp""]",2024-07-26,ACTUAL,1,2025-05-01,ACTUAL,11,ACTUAL
+NCT05003167,"[""Amyotrophic Lateral Sclerosis""]",2022-06-01,ACTUAL,1,2023-06-08,ACTUAL,13,ACTUAL
+NCT05006352,"[""Amyotrophic Lateral Sclerosis""]",2024-06-05,ACTUAL,0,,,29,ACTUAL
+NCT05039099,"[""Amyotrophic Lateral Sclerosis""]",2025-08-13,ACTUAL,1,2026-09-30,ACTUAL,73,ACTUAL
+NCT05039268,"[""Amyotrophic Lateral Sclerosis""]",2022-09-12,ACTUAL,1,2023-10-11,ACTUAL,16,ACTUAL
+NCT05136885,"[""Amyotrophic Lateral Sclerosis""]",2023-08-25,ACTUAL,1,2024-08-28,ACTUAL,161,ACTUAL
+NCT05163886,"[""Amyotrophic Lateral Sclerosis"", ""ALS""]",2025-05-31,ACTUAL,1,2026-09-29,ACTUAL,15,ACTUAL
+NCT05176093,"[""Amyotrophic Lateral Sclerosis""]",2024-08-23,ACTUAL,1,2025-05-29,ACTUAL,8,ACTUAL
+NCT05178810,"[""Amyotrophic Lateral Sclerosis""]",2023-10-26,ACTUAL,1,2025-03-18,ACTUAL,313,ACTUAL
+NCT05189106,"[""Amyotrophic Lateral Sclerosis"", ""Alzheimer Disease"", ""Mild Cognitive Impairment""]",2025-06-20,ACTUAL,1,2026-06-30,ACTUAL,17,ACTUAL
+NCT05328492,"[""Amyotrophic Lateral Sclerosis"", ""Respiratory Failure"", ""Respiratory Insufficiency"", ""Sleep-Disordered Breathing"", ""Neuro-Degenerative Disease"", ""Neuron Disease, Motor"", ""Nervous System Diseases"", ""Neuromuscular Diseases""]",2024-10-01,ACTUAL,0,,,15,ACTUAL
+NCT05357950,"[""Amyotrophic Lateral Sclerosis"", ""ALS""]",2024-11-04,ACTUAL,0,,,69,ACTUAL
+NCT05404867,"[""Amyotrophic Lateral Sclerosis""]",2024-01-08,ACTUAL,0,,,31,ACTUAL
+NCT05498883,"[""Amyotrophic Lateral Sclerosis""]",2024-07-03,ACTUAL,0,,,93,ACTUAL
+NCT05508074,"[""Amyotrophic Lateral Sclerosis"", ""ALS""]",2025-01-20,ACTUAL,1,2025-10-10,ACTUAL,51,ACTUAL
+NCT05542576,"[""Parkinson Disease"", ""Amyotrophic Lateral Sclerosis""]",2023-03-15,ACTUAL,1,2025-08-20,ACTUAL,13,ACTUAL
+NCT05562960,"[""Amyotrophic Lateral Sclerosis"", ""Plasmapheresis""]",2025-03-31,ACTUAL,0,,,5,ACTUAL
+NCT05568615,"[""ALS""]",2023-06-27,ACTUAL,1,2025-02-03,ACTUAL,15,ACTUAL
+NCT05595850,"[""Amyotrophic Lateral Sclerosis"", ""Caregiver Burden""]",2025-04-10,ACTUAL,0,,,100,ACTUAL
+NCT05619783,"[""Amyotrophic Lateral Sclerosis""]",2024-10-30,ACTUAL,0,,,352,ACTUAL
+NCT05740813,"[""Amyotrophic Lateral Sclerosis""]",2024-10-03,ACTUAL,1,2025-11-14,ACTUAL,310,ACTUAL
+NCT05742828,"[""Amyotrophic Lateral Sclerosis""]",2020-03-31,ACTUAL,0,,,39,ACTUAL
+NCT05795907,"[""Amyotrophic Lateral Sclerosis (Healthy Volunteers)""]",2021-07-20,ACTUAL,0,,,84,ACTUAL
+NCT05797701,"[""Amyotrophic Lateral Sclerosis (Healthy Volunteers)""]",2021-09-06,ACTUAL,0,,,18,ACTUAL
+NCT05797753,"[""Amyotrophic Lateral Sclerosis"", ""Healthy Volunteer""]",2022-07-01,ACTUAL,0,,,16,ACTUAL
+NCT05829330,"[""Amyotrophic Lateral Sclerosis""]",2026-05-01,ACTUAL,0,,,46,ACTUAL
+NCT05842941,"[""Amyotrophic Lateral Sclerosis""]",2024-10-29,ACTUAL,1,2026-01-28,ACTUAL,249,ACTUAL
+NCT05882695,"[""Amyotrophic Lateral Sclerosis""]",2025-06-27,ACTUAL,0,,,88,ACTUAL
+NCT05889572,"[""Amyotrophic Lateral Sclerosis"", ""ALS""]",2024-07-22,ACTUAL,0,,,15,ACTUAL
+NCT05903690,"[""Gene Mutation""]",2024-07-11,ACTUAL,0,,,6,ACTUAL
+NCT05974579,"[""Amyotrophic Lateral Sclerosis""]",2026-03-31,ACTUAL,0,,,8,ACTUAL
+NCT05979688,"[""Amyotrophic Lateral Sclerosis"", ""Myasthenia Gravis""]",2024-11-01,ACTUAL,0,,,13,ACTUAL
+NCT05981040,"[""Amyotrophic Lateral Sclerosis""]",2024-06-26,ACTUAL,0,,,24,ACTUAL
+NCT06119087,"[""Amyotrophic Lateral Sclerosis"", ""Chronic Respiratory Failure"", ""Airway Clearance Impairment"", ""Neuromuscular Diseases""]",2026-07-30,ACTUAL,0,,,23,ACTUAL
+NCT06165172,"[""Amyotrophic Lateral Sclerosis""]",2024-08-31,ACTUAL,0,,,5,ACTUAL
+NCT06177431,"[""Motor Neuron Disease""]",2025-05-30,ACTUAL,0,,,12,ACTUAL
+NCT06256107,"[""Motor Neuron Disease""]",2023-10-31,ACTUAL,0,,,6,ACTUAL
+NCT06286475,"[""Healthy Volunteers""]",2024-04-08,ACTUAL,0,,,22,ACTUAL
+NCT06307301,"[""Amyotrophic Lateral Sclerosis""]",2023-12-31,ACTUAL,0,,,5,ACTUAL
+NCT06363357,"[""Muscular Dystrophy, Duchenne"", ""Orthotic Devices"", ""Upper Extremity"", ""Neuromuscular Diseases (NMD)"", ""Fascioscapulohumeral Muscular Dystrophy"", ""Spinal Muscular Atrophy (SMA)"", ""ALS (Amyotrophic Lateral Sclerosis)"", ""LGMD"", ""SCI - Spinal Cord Injury""]",2025-12-31,ACTUAL,0,,,8,ACTUAL
+NCT06365216,"[""Amyotrophic Lateral Sclerosis""]",2026-09-08,ACTUAL,0,,,83,ACTUAL
+NCT06429059,"[""Amyotrophic Lateral Sclerosis ALS""]",2025-06-24,ACTUAL,1,2026-10-27,ACTUAL,50,ACTUAL
+NCT06676423,"[""Amyotrophic Lateral Sclerosis""]",2023-11-27,ACTUAL,0,,,8,ACTUAL
+NCT06714396,"[""Amyotrophic Lateral Sclerosis""]",2025-08-22,ACTUAL,0,,,12,ACTUAL
+NCT06769620,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2023-10-24,ACTUAL,0,,,44,ACTUAL
+NCT06849115,"[""Amyotrophic Lateral Sclerosis (ALS)""]",2025-02-13,ACTUAL,0,,,4,ACTUAL
+NCT06889857,"[""Amyotrophic Lateral Sclerosis""]",2026-05-18,ACTUAL,0,,,8,ACTUAL
+NCT07047209,"[""ALS (Amyotrophic Lateral Sclerosis)""]",2026-05-13,ACTUAL,0,,,41,ACTUAL
+NCT07095712,"[""Amyotrophic Lateral Sclerosis""]",2025-12-16,ACTUAL,0,,,1,ACTUAL
+NCT07491562,"[""ALS - Amyotrophic Lateral Sclerosis""]",2026-08-18,ACTUAL,0,,,10,ACTUAL
+NCT07625605,"[""Amyotrophic Lateral Sclerosis (ALS)"", ""Parkinson&#39;s Disease (PD)""]",2025-05-21,ACTUAL,0,,,43,ACTUAL
+NCT07656714,"[""Amyotrophic Lateral Sclerosis"", ""Respiratory Infection""]",2025-04-27,ACTUAL,0,,,14,ACTUAL
+NCT07680361,"[""Tetraplegia"", ""Functional Tetraplegia"", ""Spinal Cord Injury"", ""Muscular Dystrophy"", ""ALS (Amyotrophic Lateral Sclerosis)"", ""Multiple Sclerosis""]",2023-04-21,ACTUAL,0,,,18,ACTUAL

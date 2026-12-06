@@ -1,0 +1,13 @@
+first_year,last_year,enrollment_group,n,by_deadline,uncertain_timing,later,no_results,posted_snapshot,pct_by_lower,pct_by_upper,pct_snapshot,estimated_post_dates,month_only_completion,posted_before_completion
+2009,2013,under_50,30,2,0,7,21,9,6.667,6.667,30.0,7,30,0
+2009,2013,50_or_more,21,2,0,8,11,10,9.524,9.524,47.619,3,17,0
+2009,2013,unknown_or_not_actual,4,0,0,0,4,0,0.0,0.0,0.0,0,4,0
+2014,2018,under_50,53,10,0,8,35,18,18.868,18.868,33.962,2,31,0
+2014,2018,50_or_more,32,3,1,8,20,12,9.375,12.5,37.5,1,21,0
+2014,2018,unknown_or_not_actual,0,0,0,0,0,0,,,,0,0,0
+2019,2023,under_50,61,12,0,7,42,19,19.672,19.672,31.148,0,2,1
+2019,2023,50_or_more,42,16,0,4,22,20,38.095,38.095,47.619,0,4,0
+2019,2023,unknown_or_not_actual,2,0,0,0,2,0,0.0,0.0,0.0,0,0,0
+2009,2023,under_50,144,24,0,22,98,46,16.667,16.667,31.944,9,63,1
+2009,2023,50_or_more,95,21,1,20,53,42,22.105,23.158,44.211,4,42,0
+2009,2023,unknown_or_not_actual,6,0,0,0,6,0,0.0,0.0,0.0,0,4,0
