@@ -1,5 +1,7 @@
 # When do ALS trial results appear on ClinicalTrials.gov?
 
+**[Try the interactive demo on Hugging Face](https://huggingface.co/spaces/rayliulhr/trial-evidence?project=als-trial-evidence).** Compare ALS trial reporting at two years with the registry snapshot.
+
 Of 105 interventional studies that listed amyotrophic lateral sclerosis (ALS) and finished from 2019 through 2023, **28 (27%) had registry results by two years after study completion**. Another 11 posted later. At the December 2026 snapshot, 66 had no results on the registry. Those studies may have reported elsewhere.
 
 This independent, AI-assisted analysis uses public study records. The question is what a reader could find in the registry. It does not evaluate treatments, patient outcomes or legal compliance.
